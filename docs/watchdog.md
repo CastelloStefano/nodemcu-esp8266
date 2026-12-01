@@ -1,7 +1,7 @@
 # Router watchdog v2
 
-Code: `src/watchdog_v2/main.cpp`, PlatformIO env `watchdog_v2`.
-The original firmware (`src/main.cpp`, env `nodemcuv2`) is untouched.
+Code: `src/watchdog_v2/main.cpp`, PlatformIO env `watchdog_ClaudioBisio`.
+The original firmware (`src/main.cpp`, env `nodemcu_Mara`) is untouched.
 
 ## Behaviour
 - Checks `http://clients3.google.com/generate_204` every 5 s (OK only on HTTP 204).
@@ -14,7 +14,7 @@ The original firmware (`src/main.cpp`, env `nodemcuv2`) is untouched.
 ## Setup
 - Copy `include/secrets.h.example` to `include/secrets.h` (git-ignored) and set
   `WIFI_SSID` / `WIFI_PASSWORD`.
-- Flash: `ENV=watchdog_v2 scripts/flash.sh [port]`.
+- Flash: `ENV=watchdog_ClaudioBisio scripts/flash.sh [port]`.
 - Quick bench test: temporarily lower `BOOT_WAIT` and `LONG_PAUSE`.
 
 ## Wiring

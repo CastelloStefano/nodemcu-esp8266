@@ -1,6 +1,6 @@
 # NodeMCU v2 (ESP-12E) notes
 
-- PlatformIO env: `nodemcuv2`, Arduino framework, 4 MB flash.
+- PlatformIO env: `nodemcu_Mara`, Arduino framework, 4 MB flash.
 - `pio` is not on PATH: use `~/.platformio/penv/bin/pio`.
 - USB-serial chip: CH340 or CP2102; macOS has built-in drivers.
   Port appears as `/dev/cu.usbserial-*` or `/dev/cu.wchusbserial*`.
